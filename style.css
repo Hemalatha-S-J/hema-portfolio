@@ -1,0 +1,474 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Basic Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #08080d;
+    color: white;
+}
+
+/* Navigation */
+header {
+    width: 100%;
+    padding: 20px 8%;
+    background: rgba(8, 8, 13, 0.9);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #25202f;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #a855f7;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c084fc;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 10%;
+    background: radial-gradient(circle at 80% 40%, #35145a 0%, #08080d 50%);
+}
+
+.hero-content {
+    max-width: 60%;
+    animation: fadeIn 1.2s ease;
+}
+
+.welcome {
+    color: #c084fc;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin-bottom: 10px;
+}
+
+.hero h1 span,
+.section h2 span {
+    color: #a855f7;
+}
+
+.hero h2 {
+    font-size: 28px;
+    color: #c084fc;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #bbb;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: linear-gradient(90deg, #9333ea, #c084fc);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #a855f7;
+}
+
+/* Common Sections */
+.section {
+    padding: 80px 10%;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+/* Bento Grid */
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Cards */
+.card,
+.about-card {
+    background: linear-gradient(145deg, #171320, #100e17);
+    border: 1px solid #38234e;
+    padding: 30px;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.card:hover,
+.about-card:hover {
+    transform: translateY(-8px);
+    border-color: #a855f7;
+    box-shadow: 0 10px 30px rgba(168, 85, 247, 0.15);
+}
+
+.card {
+    color: #ddd;
+    text-align: center;
+}
+
+.about-card {
+    max-width: 800px;
+    margin: auto;
+    line-height: 2;
+    color: #bbb;
+}
+
+.project-card h3 {
+    color: #c084fc;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #aaa;
+    line-height: 1.8;
+}
+
+/* Contact */
+.contact-card {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.contact-card a {
+    color: #c084fc;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-card a:hover {
+    color: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #888;
+    border-top: 1px solid #25202f;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .nav-links {
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .bento-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 50px 7%;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .contact-card {
+        flex-direction: column;
+    }
+}
+
+/* Scroll Reveal Animation */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: all 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Navigation Active Effect */
+
+.nav-links a.active {
+    color: #c084fc;
+}
+
+/* Card Hover Animation */
+
+.card {
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 10px 35px rgba(168, 85, 247, 0.2);
+}
+/* Typing Animation Style */
+.typing-text {
+    color: #a78bfa;
+    font-weight: 700;
+    border-right: 3px solid #a78bfa;
+    padding-right: 5px;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+/* Modern Profile Card */
+.profile-card {
+    margin-top: 0;
+    padding: 35px;
+    width: 300px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(4, 3, 8, 0.3);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 30px rgba(139, 92, 246, 0.15);
+    transition: 0.4s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 35px rgba(139, 92, 246, 0.3);
+}
+
+.profile-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #8b5cf6, #c084fc);
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.profile-card h3 {
+    margin-bottom: 10px;
+}
+
+.profile-card p {
+    color: #c4b5fd;
+    margin-bottom: 12px;
+}
+
+.profile-card span {
+    font-size: 13px;
+    color: #aaa;
+}
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 5%;
+        gap: 35px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .profile-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+}
+/* Project Card Hover Animation */
+.card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(139, 92, 246, 0.25);
+}
+/* Button Hover Animation */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.4);
+}
+/* GitHub Link Styling */
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #a78bfa;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.card a:hover {
+    color: #ffffff;
+    transform: translateX(5px);
+}
+/* Modern Background Glow */
+body {
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(124, 58, 237, 0.12),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(168, 85, 247, 0.10),
+            transparent 35%
+        ),
+        #08080d;
+}
+/* Glassmorphism Project Cards */
+.card {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    transition: all 0.4s ease;
+}
+
+.card:hover {
+    border-color: #a78bfa;
+    background: rgba(139, 92, 246, 0.10);
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(139, 92, 246, 0.18);
+}
+/* Modern Skills Hover */
+.skill {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(167, 139, 250, 0.2);
+    border-radius: 16px;
+    padding: 22px;
+    text-align: center;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.skill:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.2);
+}
+/* Modern Navbar Hover */
+.nav-links a {
+    position: relative;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #a78bfa;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #a78bfa;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+/* Modern About Card */
+.about-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(167, 139, 250, 0.2);
+    border-radius: 24px;
+    padding: 35px;
+    backdrop-filter: blur(15px);
+    transition: 0.4s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    border-color: #a78bfa;
+    box-shadow: 0 15px 35px rgba(139, 92, 246, 0.15);
+}
