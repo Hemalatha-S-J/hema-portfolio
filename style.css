@@ -472,3 +472,153 @@ body {
     border-color: #a78bfa;
     box-shadow: 0 15px 35px rgba(139, 92, 246, 0.15);
 }
+
+/* ===== COMPLETE LIGHT LAVENDER THEME ===== */
+
+body {
+    background: #f7f5ff !important;
+    color: #30264a !important;
+}
+
+/* Navbar */
+nav {
+    background: rgba(255, 255, 255, 0.95) !important;
+    box-shadow: 0 3px 20px rgba(100, 70, 150, 0.08);
+}
+
+.nav-links a {
+    color: #51446f !important;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #9065dc !important;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #f7f5ff, #eee7ff, #ffffff) !important;
+}
+
+.hero h1,
+.hero h2,
+.section h2 {
+    color: #39275c !important;
+}
+
+.hero p,
+.section p {
+    color: #716783 !important;
+}
+
+/* Highlight text */
+.typing-text {
+    color: #9065dc !important;
+    border-right-color: #9065dc !important;
+}
+
+/* Profile card */
+.profile-card {
+    background: linear-gradient(145deg, #ffffff, #eee7ff) !important;
+    border: 1px solid #e2d6ff !important;
+    box-shadow: 0 12px 35px rgba(120, 85, 180, 0.12);
+    color: #39275c !important;
+}
+
+/* All cards */
+.card,
+.about-card,
+.skill,
+.project-card {
+    background: #ffffff !important;
+    color: #51446f !important;
+    border: 1px solid #e9e1fa !important;
+    box-shadow: 0 8px 25px rgba(100, 70, 150, 0.08);
+}
+
+.card h3,
+.about-card h3 {
+    color: #39275c !important;
+}
+
+.card p,
+.about-card p {
+    color: #716783 !important;
+}
+
+/* Skills */
+.skill {
+    background: #eee8ff !important;
+    color: #7954c5 !important;
+}
+
+/* Buttons */
+.btn {
+    background: linear-gradient(135deg, #a78bfa, #8b5cf6) !important;
+    color: #ffffff !important;
+    border: none;
+    box-shadow: 0 6px 18px rgba(139, 92, 246, 0.2);
+}
+
+/* Project links */
+.card a {
+    color: #8055d5 !important;
+}
+
+/* Sections */
+.section {
+    background: transparent !important;
+}
+
+/* Footer */
+footer {
+    background: #eee8ff !important;
+    color: #625477 !important;
+}
+
+/* Profile icon */
+.profile-icon {
+    background: linear-gradient(135deg, #a78bfa, #c4b5fd) !important;
+    color: #ffffff !important;
+}
+
+/* Smooth transitions */
+.card,
+.skill,
+.btn,
+.profile-card,
+.nav-links a {
+    transition: all 0.3s ease;
+}
+
+/* Background decoration */
+body::before {
+    background: radial-gradient(
+        circle,
+        rgba(196, 181, 253, 0.22),
+        transparent 70%
+    ) !important;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    body {
+        background: #f7f5ff !important;
+    }
+
+    .hero {
+        background: linear-gradient(
+            180deg,
+            #f7f5ff,
+            #eee7ff
+        ) !important;
+    }
+}
+header,
+nav,
+.navbar {
+    background: #ffffff !important;
+    color: #39275c !important;
+    border-bottom: 1px solid #eee8ff;
+    box-shadow: 0 3px 15px rgba(120, 90, 180, 0.08);
+}
