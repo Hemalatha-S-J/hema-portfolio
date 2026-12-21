@@ -633,3 +633,12 @@ nav,
     display: block;
     margin: 0 auto 20px;
 }
+.profile-card .profile-photo {
+    width: 80px !important;
+    height: 80px !important;
+    max-width: 80px !important;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 15px;
+}
