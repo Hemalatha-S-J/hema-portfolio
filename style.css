@@ -301,10 +301,10 @@ footer {
 
 .profile-card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 0 35px rgba(139, 92, 246, 0.3);
+    box-shadow:.profile-icon 0 0 35px rgba(139, 92, 246, 0.3);
 }
 
-.profile-icon {
+ {
     width: 80px;
     height: 80px;
     margin: 0 auto 20px;
@@ -315,6 +315,16 @@ footer {
     background: linear-gradient(135deg, #8b5cf6, #c084fc);
     font-size: 35px;
     font-weight: bold;
+}
+.profile-card img.profile-photo {
+    width: 65px !important;
+    height: 65px !important;
+    min-width: 65px !important;
+    max-width: 65px !important;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 15px;
 }
 
 .profile-card h3 {
